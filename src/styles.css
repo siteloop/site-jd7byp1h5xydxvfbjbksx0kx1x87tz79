@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --color-brand: oklch(0.45 0.15 250);
+  /* Deep teal-green brand, with a calm blue accent for the bird portfolio */
+  --color-brand: oklch(0.42 0.08 185);
+  --color-accent: oklch(0.55 0.12 235);
 }

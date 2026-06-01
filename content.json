@@ -1,4 +1,38 @@
 {
-  "brand": "Your site",
-  "tagline": "Welcome — your site is being prepared."
+  "brand": "Rhys Maiden",
+  "tagline": "Bird Photography",
+  "intro": "Quiet moments with wild birds — captured in the field, from misty wetlands to forest canopies.",
+  "gallery": [
+    {
+      "title": "Kingfisher at Dawn",
+      "location": "Riverbank wetlands",
+      "caption": "A flash of blue over still water."
+    },
+    {
+      "title": "Heron in the Reeds",
+      "location": "Coastal marsh",
+      "caption": "Patience rewarded at first light."
+    },
+    {
+      "title": "Goldfinch in Spring",
+      "location": "Meadow hedgerow",
+      "caption": "Colour against fresh green growth."
+    },
+    {
+      "title": "Kestrel Hovering",
+      "location": "Open downland",
+      "caption": "Holding steady on the wind."
+    },
+    {
+      "title": "Robin in the Thicket",
+      "location": "Woodland edge",
+      "caption": "A familiar face among the brambles."
+    },
+    {
+      "title": "Egret in Flight",
+      "location": "Estuary flats",
+      "caption": "White wings over blue-green shallows."
+    }
+  ],
+  "footer": "Prints and enquiries — Rhys Maiden"
 }
